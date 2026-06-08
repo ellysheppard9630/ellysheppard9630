@@ -29,6 +29,25 @@ This GitHub serves as a collection of:
 - Technical learning projects
 - Architecture and modernization notes
 
+## Featured Repositories
+
+### 🤖 AI for Product Leaders
+
+Practical AI workflows, prompts, frameworks, and reusable skills for product teams.
+
+### 📈 Product Leadership Playbook
+
+Frameworks, templates, and operating models for modern product organizations.
+
+### 🔗 Integration Patterns
+
+Reference architectures, readiness reviews, and integration design guidance.
+
+### 🧠 Product Case Studies
+
+Analysis of product decisions, strategy, and execution.
+
+
 ## Current Interests
 
 - Agentic AI for Product Teams
