@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Elly 👋
 
-<!--
-**ellysheppard9630/ellysheppard9630** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Director of Product Management focused on Retail ERP, platform modernization, integrations, and AI-enabled product delivery.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I lead product strategy and execution for enterprise retail solutions that help organizations improve operational efficiency and scale effectively.
+
+My work sits at the intersection of business strategy, technology, and customer outcomes, partnering closely with engineering, architecture, and business stakeholders to deliver impactful products.
+
+### Areas of Focus
+
+- Retail ERP Solutions
+- Product Strategy & Execution
+- API & Third-Party Integrations
+- Platform Services & Modernization
+- Infrastructure Collaboration
+- AI Adoption & Enablement
+- Enterprise Product Leadership
+
+## What You'll Find Here
+
+This GitHub serves as a collection of:
+
+- Product management frameworks
+- AI workflows and experiments
+- Integration and API documentation
+- Product strategy artifacts
+- Technical learning projects
+- Architecture and modernization notes
+
+## Current Interests
+
+- Agentic AI for Product Teams
+- AI-Augmented Product Discovery
+- Enterprise Platform Strategy
+- Integration Design Patterns
+- Product Operating Models
+- Technical Leadership
+
+## Philosophy
+
+> Great products emerge when customer needs, business goals, and technical capabilities are aligned.
+
+## Connect
+
+- LinkedIn: [Add your LinkedIn URL]
