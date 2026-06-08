@@ -63,4 +63,4 @@ Analysis of product decisions, strategy, and execution.
 
 ## Connect
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/elly-sheppard-cspo-icbb-cca-f-05b0731a2/
