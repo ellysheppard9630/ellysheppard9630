@@ -20,6 +20,13 @@ A small, runnable example of a store and an ERP exchanging sales without losing 
 - **Shows:** outbox, idempotency keys, retries with backoff, an OpenAPI contract and automated tests
 - **Start with:** the [design decisions](https://github.com/ellysheppard9630/integration-patterns/blob/main/docs/decisions.md), which explain each trade-off
 
+### 🛡️ [skill-guard](https://github.com/ellysheppard9630/skill-guard)
+
+A command-line tool that checks AI skills for confidential details and broken structure before they are published, including in git history.
+
+- **Shows:** AI governance in practice, rule design, clear failure behavior and automated tests
+- **Start with:** the [design decisions](https://github.com/ellysheppard9630/skill-guard/blob/main/docs/decisions.md)
+
 ### 📘 [Product Leadership Playbook](https://github.com/ellysheppard9630/product-leadership-playbook)
 
 How I think a product organization should run: principles, operating model, discovery, delivery and meetings.
