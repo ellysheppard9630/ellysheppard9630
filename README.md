@@ -1,66 +1,32 @@
 # Hi, I'm Elly 👋
 
-Director of Product Management focused on Retail ERP, platform modernization, integrations, and AI-enabled product delivery.
+I'm a Director of Product Management working on retail ERP, integrations, platform modernization and AI-enabled product delivery.
 
-## About Me
+I work where business strategy meets technical decisions. That means partnering with engineering and architecture on what to build, why it matters and which trade-offs to accept.
 
-I lead product strategy and execution for enterprise retail solutions that help organizations improve operational efficiency and scale effectively.
+## Areas of focus
 
-My work sits at the intersection of business strategy, technology, and customer outcomes, partnering closely with engineering, architecture, and business stakeholders to deliver impactful products.
+- **Retail ERP:** product strategy and execution for enterprise retail
+- **Integrations:** APIs, third-party systems and partner readiness
+- **Platform modernization:** moving established products forward without losing what customers rely on
+- **AI enablement:** practical AI workflows for product teams
 
-### Areas of Focus
+## Featured work
 
-- Retail ERP Solutions
-- Product Strategy & Execution
-- API & Third-Party Integrations
-- Platform Services & Modernization
-- Infrastructure Collaboration
-- AI Adoption & Enablement
-- Enterprise Product Leadership
+### 📘 [Product Leadership Playbook](https://github.com/ellysheppard9630/product-leadership-playbook)
 
-## What You'll Find Here
+How I think a product organization should run: principles, operating model, discovery, delivery and meetings.
 
-This GitHub serves as a collection of:
+Good places to start:
 
-- Product management frameworks
-- AI workflows and experiments
-- Integration and API documentation
-- Product strategy artifacts
-- Technical learning projects
-- Architecture and modernization notes
+- [Product vs. Engineering](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/02-operating-model/01-product-vs-engineering.md): who owns which decisions
+- [Technical Discovery](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/04-discovery/03-technical-discovery.md): reducing technical uncertainty before building
+- [Decision Records](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/04-discovery/04-decision-records.md): capturing why a decision was made
 
-## Featured Repositories
-
-### 🤖 AI for Product Leaders
-
-Practical AI workflows, prompts, frameworks, and reusable skills for product teams.
-
-### 📈 Product Leadership Playbook
-
-Frameworks, templates, and operating models for modern product organizations.
-
-### 🔗 Integration Patterns
-
-Reference architectures, readiness reviews, and integration design guidance.
-
-### 🧠 Product Case Studies
-
-Analysis of product decisions, strategy, and execution.
-
-
-## Current Interests
-
-- Agentic AI for Product Teams
-- AI-Augmented Product Discovery
-- Enterprise Platform Strategy
-- Integration Design Patterns
-- Product Operating Models
-- Technical Leadership
-
-## Philosophy
+## How I work
 
 > Great products emerge when customer needs, business goals, and technical capabilities are aligned.
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/elly-sheppard-cspo-icbb-cca-f-05b0731a2/
+[LinkedIn](https://www.linkedin.com/in/elly-sheppard-cspo-icbb-cca-f-05b0731a2/)
