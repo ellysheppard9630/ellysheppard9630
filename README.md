@@ -13,6 +13,13 @@ I work where business strategy meets technical decisions. That means partnering 
 
 ## Featured work
 
+### 🔗 [Integration Patterns](https://github.com/ellysheppard9630/integration-patterns)
+
+A small, runnable example of a store and an ERP exchanging sales without losing any or counting any twice, even when the network drops or a system goes down.
+
+- **Shows:** outbox, idempotency keys, retries with backoff, an OpenAPI contract and automated tests
+- **Start with:** the [design decisions](https://github.com/ellysheppard9630/integration-patterns/blob/main/docs/decisions.md), which explain each trade-off
+
 ### 📘 [Product Leadership Playbook](https://github.com/ellysheppard9630/product-leadership-playbook)
 
 How I think a product organization should run: principles, operating model, discovery, delivery and meetings.
