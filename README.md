@@ -37,6 +37,10 @@ Good places to start:
 - [Technical Discovery](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/04-discovery/03-technical-discovery.md): reducing technical uncertainty before building
 - [Decision Records](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/04-discovery/04-decision-records.md): capturing why a decision was made
 
+### 🗺️ [Portfolio Roadmap](https://github.com/users/ellysheppard9630/projects/1)
+
+What I'm building now, next and later across these projects, with the reason for each planned item and how I'll know it's done.
+
 ## How I work
 
 > Great products emerge when customer needs, business goals, and technical capabilities are aligned.
