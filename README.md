@@ -27,6 +27,13 @@ A command-line tool that checks AI skills for confidential details and broken st
 - **Shows:** AI governance in practice, rule design, clear failure behavior and automated tests
 - **Start with:** the [design decisions](https://github.com/ellysheppard9630/skill-guard/blob/main/docs/decisions.md)
 
+### 🌱 [plg-pivot](https://github.com/ellysheppard9630/plg-pivot)
+
+An AI agent skill that decides whether a software product suits product-led growth, whether the team is ready to start, and how to test it.
+
+- **Shows:** product strategy turned into clear decision rules, with evidence kept separate from assumptions
+- **Start with:** the [example brief](https://github.com/ellysheppard9630/plg-pivot/blob/main/examples/field-service-brief.md)
+
 ### 📘 [Product Leadership Playbook](https://github.com/ellysheppard9630/product-leadership-playbook)
 
 How I think a product organization should run: principles, operating model, discovery, delivery and meetings.
