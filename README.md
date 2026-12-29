@@ -13,6 +13,13 @@ I work where business strategy meets technical decisions. That means partnering 
 
 ## Featured work
 
+### 🤖 [The AI Force](https://github.com/ellysheppard9630/ai-force)
+
+A human-led, multi-agent operating model for AI-assisted software delivery, from technical discovery and requirements through independent code review, adversarial QA, and knowledge management.
+
+- **Shows:** specialized agent design, evidence-based handoffs, human approval gates, and practical AI governance
+- **Start with:** the [workflow](https://github.com/ellysheppard9630/ai-force#the-workflow) and [design decisions](https://github.com/ellysheppard9630/ai-force/blob/main/docs/decisions.md)
+
 ### 🤖 The AI Force
 A human-led, multi-agent operating model for AI-assisted software delivery, from technical discovery and requirements through independent code review, adversarial QA, and knowledge management.
 
