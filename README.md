@@ -1,70 +1,88 @@
-# Hi, I'm Elly 👋
+<picture>
 
-I'm a Director of Product Management working on retail ERP, integrations, platform modernization and AI-enabled product delivery.
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
 
-I work where business strategy meets technical decisions. That means partnering with engineering and architecture on what to build, why it matters and which trade-offs to accept.
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
 
-## Areas of focus
+  <img alt="Hey, I’m Elly! Elly Sheppard | Product leader, AI tinkerer, systems thinker | Director of Product Management" src="assets/header-light.svg" width="960">
 
-- **Retail ERP:** product strategy and execution for enterprise retail
-- **Integrations:** APIs, third-party systems and partner readiness
-- **Platform modernization:** moving established products forward without losing what customers rely on
-- **AI enablement:** practical AI workflows for product teams
+</picture>
 
-## Featured work
+LinkedIn · All repositories · Portfolio roadmap
 
-### 🤖 [The AI Force](https://github.com/ellysheppard9630/ai-force)
+I like figuring out how things work, why they break, and how to make them better. By day, I lead product management across enterprise retail software, integrations, platform modernization and AI-enabled delivery. On my own time, I build prototypes, experiment with agents, and turn interesting problems into projects.
 
-A human-led, multi-agent operating model for AI-assisted software delivery, from technical discovery and requirements through independent code review, adversarial QA, and knowledge management.
+Things I’ve built
 
-- **Shows:** specialized agent design, evidence-based handoffs, human approval gates, and practical AI governance
-- **Start with:** the [workflow](https://github.com/ellysheppard9630/ai-force#the-workflow) and [design decisions](https://github.com/ellysheppard9630/ai-force/blob/main/docs/decisions.md)
+<table>
 
-### 🤖 The AI Force
-A human-led, multi-agent operating model for AI-assisted software delivery, from technical discovery and requirements through independent code review, adversarial QA, and knowledge management.
+<tr>
 
-- **Shows:** Specialized agent design, evidence-based handoffs, human approval gates, and practical AI governance.
-- **Start with:** The workflow and design decisions.
+<td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/ai-force"><img src="assets/projects/ai-force.svg" width="224" alt="The AI Force project illustration"></a></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/ai-force">The AI Force</a></strong><br>Human-led, multi-agent software delivery: technical discovery, requirements, independent code review, adversarial QA and knowledge management.<br><br><em>Agent specialization · evidence-based handoffs · human approval gates</em></td>
 
-### 🔗 [Integration Patterns](https://github.com/ellysheppard9630/integration-patterns)
+</tr>
 
-A small, runnable example of a store and an ERP exchanging sales without losing any or counting any twice, even when the network drops or a system goes down.
+<tr>
 
-- **Shows:** outbox, idempotency keys, retries with backoff, an OpenAPI contract and automated tests
-- **Start with:** the [design decisions](https://github.com/ellysheppard9630/integration-patterns/blob/main/docs/decisions.md), which explain each trade-off
+<td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/integration-patterns"><img src="assets/projects/integration-patterns.svg" width="224" alt="Integration Patterns project illustration"></a></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/integration-patterns">Integration Patterns</a></strong><br>A runnable Python example of reliable sales exchange between two systems, even when the network drops or a service fails.<br><br><em>Outbox · idempotency · retries · OpenAPI · automated tests</em></td>
 
-### 🛡️ [skill-guard](https://github.com/ellysheppard9630/skill-guard)
+</tr>
 
-A command-line tool that checks AI skills for confidential details and broken structure before they are published, including in git history.
+<tr>
 
-- **Shows:** AI governance in practice, rule design, clear failure behavior and automated tests
-- **Start with:** the [design decisions](https://github.com/ellysheppard9630/skill-guard/blob/main/docs/decisions.md)
+<td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/skill-guard"><img src="assets/projects/skill-guard.svg" width="224" alt="Skill Guard project illustration"></a></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/skill-guard">Skill Guard</a></strong><br>A dependency-free Python CLI that checks AI agent skills for confidential details and structural problems before publication, including Git history.<br><br><em>Rule design · fail-safe behavior · automated checks</em></td>
 
-### 🌱 [plg-pivot](https://github.com/ellysheppard9630/plg-pivot)
+</tr>
 
-An AI agent skill that decides whether a software product suits product-led growth, whether the team is ready to start, and how to test it.
+<tr>
 
-- **Shows:** product strategy turned into clear decision rules, with evidence kept separate from assumptions
-- **Start with:** the [example brief](https://github.com/ellysheppard9630/plg-pivot/blob/main/examples/field-service-brief.md)
+<td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/plg-pivot"><img src="assets/projects/plg-pivot.svg" width="224" alt="PLG Pivot project illustration"></a></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/plg-pivot">PLG Pivot</a></strong><br>An AI agent skill for evaluating product-led growth fit, readiness and experiments, separating evidence from assumptions.<br><br><em>Decision rules · discovery · experiment design</em></td>
 
-### 📘 [Product Leadership Playbook](https://github.com/ellysheppard9630/product-leadership-playbook)
+</tr>
 
-How I think a product organization should run: principles, operating model, discovery, delivery and meetings.
+<tr>
 
-Good places to start:
+<td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/product-leadership-playbook"><img src="assets/projects/product-leadership-playbook.svg" width="224" alt="Product Leadership Playbook project illustration"></a></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/product-leadership-playbook">Product Leadership Playbook</a></strong><br>Practical frameworks for running a modern product organization, from decision ownership and technical discovery to delivery and leadership practices.<br><br><em>Product–engineering partnership · discovery · delivery</em></td>
 
-- [Product vs. Engineering](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/02-operating-model/01-product-vs-engineering.md): who owns which decisions
-- [Technical Discovery](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/04-discovery/03-technical-discovery.md): reducing technical uncertainty before building
-- [Decision Records](https://github.com/ellysheppard9630/product-leadership-playbook/blob/main/04-discovery/04-decision-records.md): capturing why a decision was made
+</tr>
 
-### 🗺️ [Portfolio Roadmap](https://github.com/users/ellysheppard9630/projects/1)
+</table>
 
-What I'm building now, next and later across these projects, with the reason for each planned item and how I'll know it's done.
+Each repository illustrates a public portfolio project or example. It does not represent proprietary employer code, production architecture or customer data.
 
-## How I work
+What I geek out about
 
-> Great products emerge when customer needs, business goals, and technical capabilities are aligned.
 
-## Connect
 
-[LinkedIn](https://www.linkedin.com/in/elly-sheppard-cspo-icbb-cca-f-05b0731a2/)
+
+
+Applied AI: design agent workflows, define evaluation and approval gates, and use automation to support human decisions.
+
+
+
+Enterprise platforms: evaluate integrations, technical trade-offs and modernization paths with reliability in mind.
+
+
+
+Delivery intelligence: use flow metrics, forecasting and analytics to make delivery decisions more transparent.
+
+
+
+Product leadership: connect customer discovery, strategy and execution through clear decision ownership and measurable outcomes.
+
+My toolkit
+
+<p><img src="assets/badges/claude-code.svg" alt="Claude Code" height="30"> <img src="assets/badges/mcp.svg" alt="MCP" height="30"> <img src="assets/badges/python.svg" alt="Python" height="30"> <img src="assets/badges/rest-apis.svg" alt="REST APIs" height="30"> <img src="assets/badges/openapi.svg" alt="OpenAPI" height="30"> <img src="assets/badges/sql.svg" alt="SQL" height="30"> <img src="assets/badges/power-bi.svg" alt="Power BI" height="30"> <img src="assets/badges/dax.svg" alt="DAX" height="30"> <img src="assets/badges/odata.svg" alt="OData" height="30"> <img src="assets/badges/azure-devops.svg" alt="Azure DevOps" height="30"> <img src="assets/badges/github.svg" alt="GitHub" height="30"> <img src="assets/badges/figma.svg" alt="Figma" height="30"></p>
+
+A mix of tools I use for technical discovery, side projects, analytics, prototyping and product delivery.
+
+When I’m not building things
+
+CrossFit, weightlifting, running, and the occasional side project that got a little out of hand.
+
+Connect on LinkedIn · Explore my GitHub
