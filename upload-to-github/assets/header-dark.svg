@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img"><title>Hey, I&#x27;m Elly! Elly Sheppard. Product leader, AI tinkerer, systems thinker. Director of Product Management.</title><rect width="960" height="302" rx="20" fill="#201938"/>
+ <g opacity=".6" stroke="#403459" stroke-width="1"><path d="M22 24 H938 M22 278 H938"/><path d="M650 24 V278" stroke-dasharray="4 7"/></g>
+ <rect x="38" y="27" width="206" height="29" rx="14.5" fill="#FFE064"/><text x="141" y="47" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="1.6" fill="#130F25">ELLY SHEPPARD</text>
+ <text x="43" y="131" font-family="Arial, Helvetica, sans-serif" font-size="69" font-weight="900" letter-spacing="-2" fill="#FF71B5">Hey, I'm Elly!</text>
+ <text x="38" y="126" font-family="Arial, Helvetica, sans-serif" font-size="69" font-weight="900" letter-spacing="-2" fill="#FFF7EC">Hey, I'm Elly!</text>
+ <text x="40" y="166" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFF7EC">Product leader. AI tinkerer. Systems thinker.</text>
+ <text x="40" y="194" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#E7D6FF">Director of Product Management</text>
+ <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#130F25">
+ <rect x="40" y="219" width="128" height="32" rx="8" fill="#FF71B5"/><text x="104" y="240" text-anchor="middle">Applied AI</text>
+ <rect x="177" y="219" width="186" height="32" rx="8" fill="#59DDF5"/><text x="270" y="240" text-anchor="middle">Enterprise platforms</text>
+ <rect x="372" y="219" width="152" height="32" rx="8" fill="#8CF2BD"/><text x="448" y="240" text-anchor="middle">Product strategy</text></g>
+ <circle cx="805" cy="151" r="113" fill="#BB9CFF" stroke="#130F25" stroke-width="4"/>
+ <path d="M716 193 Q807 250 898 193" fill="none" stroke="#130F25" stroke-width="2" stroke-dasharray="5 7" opacity=".5"/>
+ <g stroke="#130F25" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M804 57 V77" fill="none"/><rect x="794" y="48" width="20" height="17" rx="4" fill="#FFE064"/>
+ <path d="M744 111 H731 V157 H744 M863 111 H876 V157 H863" fill="#FF71B5"/>
+ <path d="M755 78 H852 V91 H865 V160 H852 V173 H755 V160 H742 V91 H755 Z" fill="#59DDF5"/>
+ <rect x="754" y="100" width="99" height="52" rx="11" fill="#130F25"/>
+ <rect x="770" y="116" width="12" height="14" rx="3" fill="#8CF2BD" stroke="none"/><rect x="825" y="116" width="12" height="14" rx="3" fill="#8CF2BD" stroke="none"/>
+ <path d="M793 134 Q803 144 814 134" stroke="#8CF2BD" fill="none"/>
+ <path d="M776 176 H831 V184 H840 V219 H767 V184 H776 Z" fill="#FFE064"/>
+ <path d="M767 189 H753 V211 H767 M840 189 H854 V211 H840" fill="#FF71B5"/>
+ <rect x="777" y="219" width="19" height="12" rx="2" fill="#59DDF5"/><rect x="811" y="219" width="19" height="12" rx="2" fill="#59DDF5"/>
+ <path d="M798 188 L807 188 L802 198 H811 L797 211 L800 201 H792 Z" fill="#FF71B5" stroke-width="2"/>
+ </g>
+ <g stroke="#130F25" stroke-width="3" stroke-linejoin="round"><path d="M714 39 L720 54 L736 56 L724 67 L727 83 L714 75 L700 83 L703 67 L692 56 L708 54 Z" fill="#FFE064"/><path d="M903 38 H911 V50 H923 V58 H911 V70 H903 V58 H891 V50 H903 Z" fill="#FF71B5"/><path d="M905 219 H913 V231 H925 V239 H913 V251 H905 V239 H893 V231 H905 Z" fill="#8CF2BD"/></g>
+ <g fill="#FF71B5"><rect x="683" y="104" width="8" height="8" rx="1"/><rect x="910" y="149" width="8" height="8" rx="1"/></g><g fill="#59DDF5"><rect x="688" y="211" width="9" height="9" rx="1"/><rect x="925" y="100" width="6" height="6" rx="1"/></g></svg>
