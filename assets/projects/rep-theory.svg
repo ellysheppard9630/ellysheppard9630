@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="256" viewBox="0 0 448 256" role="img" aria-labelledby="title desc">
+  <title id="title">Rep Theory</title>
+  <desc id="desc">Playful mint green project card with a barbell, running route and training chart.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#293147" stroke-opacity=".16" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="12" width="428" height="234" rx="24" fill="#29213c"/>
+  <rect x="5" y="5" width="428" height="234" rx="24" fill="#9cebbe" stroke="#29213c" stroke-width="5"/>
+  <rect x="15" y="15" width="408" height="214" rx="13" fill="url(#grid)"/>
+  <g stroke="#29213c" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+    <rect x="44" y="58" width="202" height="117" rx="14" fill="#fff3e8"/>
+    <path d="M64 149H225M64 149V81" fill="none"/>
+    <rect x="77" y="112" width="28" height="36" rx="3" fill="#ffa55f"/>
+    <rect x="122" y="93" width="28" height="55" rx="3" fill="#c7a6fa"/>
+    <rect x="167" y="72" width="28" height="76" rx="3" fill="#58d9e9"/>
+    <path d="M255 123H393" fill="none" stroke-width="11"/>
+    <rect x="266" y="94" width="24" height="58" rx="5" fill="#ff81b9"/>
+    <rect x="290" y="79" width="25" height="88" rx="5" fill="#ff81b9"/>
+    <rect x="334" y="79" width="25" height="88" rx="5" fill="#ff81b9"/>
+    <rect x="359" y="94" width="24" height="58" rx="5" fill="#ff81b9"/>
+    <path d="M324 40v28m-14-14h28" fill="none"/>
+    <path d="M387 45l4 10 11 1-8 8 3 11-10-5-10 5 3-11-8-8 11-1z" fill="#ffe274" stroke-width="4"/>
+  </g>
+  <rect x="27" y="190" width="384" height="35" rx="7" fill="#29213c"/>
+  <text x="219" y="213" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff3e8" letter-spacing="1.5">HYBRID TRAINING ANALYTICS</text>
+</svg>

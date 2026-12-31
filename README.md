@@ -4,7 +4,7 @@
   <img alt="Hey, I’m Elly! Elly Sheppard | Product leader, AI tinkerer, systems thinker | Director of Product Management" src="assets/header-light.svg" width="960">
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/elly-sheppard-cspo-icbb-05b0731a2) · [All repositories](https://github.com/ellysheppard9630?tab=repositories) · [Portfolio roadmap](https://github.com/users/ellysheppard9630/projects/1)
+[LinkedIn](https://www.linkedin.com/in/elly-sheppard-pm/) · [All repositories](https://github.com/ellysheppard9630?tab=repositories) · [Portfolio roadmap](https://github.com/users/ellysheppard9630/projects/1)
 
 I like figuring out how things work, why they break, and how to make them better. By day, I lead product management across enterprise retail software, integrations, platform modernization and AI-enabled delivery. On my own time, I build prototypes, experiment with agents, and turn interesting problems into projects.
 
@@ -13,11 +13,15 @@ I like figuring out how things work, why they break, and how to make them better
 <table>
 <tr>
 <td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/signal-to-action-tpm"><img src="assets/projects/signal-to-action.png" width="224" alt="Signal to Action — evidence-led technical program management illustration"></a></td>
-<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/signal-to-action-tpm">Signal to Action</a></strong><br>An interactive AI-first TPM concept that turns portfolio signals into evidence-grounded decisions, maps cross-team dependencies and keeps launch readiness under human control.<br><br><em>Risk prioritization · model-output validation · human decision gates · automated evaluations</em></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/signal-to-action-tpm">Signal to Action</a></strong><br>An interactive AI-first TPM concept that turns portfolio signals into evidence-grounded decisions, maps cross-team dependencies and keeps launch readiness under human control.<br><br><em>Risk prioritization · model-output validation · human decision gates · automated evaluations</em><br><br><strong><a href="https://ellysheppard9630.github.io/signal-to-action-tpm/">Live Demo ↗</a></strong> · <a href="https://github.com/ellysheppard9630/signal-to-action-tpm">Source Code</a></td>
 </tr>
 <tr>
 <td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/ai-force"><img src="assets/projects/ai-force.svg" width="224" alt="The AI Force project illustration"></a></td>
 <td valign="middle"><strong><a href="https://github.com/ellysheppard9630/ai-force">The AI Force</a></strong><br>Human-led, multi-agent software delivery: technical discovery, requirements, independent code review, adversarial QA and knowledge management.<br><br><em>Agent specialization · evidence-based handoffs · human approval gates</em></td>
+</tr>
+<tr>
+<td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/rep-theory"><img src="assets/projects/rep-theory.svg" width="224" alt="Rep Theory — barbell and training analytics illustration"></a></td>
+<td valign="middle"><strong><a href="https://github.com/ellysheppard9630/rep-theory">Rep Theory</a></strong><br>A local-first fitness intelligence app for hybrid athletes combining CrossFit, weightlifting and running. Explore interactive training analytics, log workouts and track personal records with clearly labeled synthetic demo data.<br><br><em>Consumer product design · data visualization · local-first architecture · tested calculations</em><br><br><strong><a href="https://ellysheppard9630.github.io/rep-theory/">Live Demo ↗</a></strong> · <a href="https://github.com/ellysheppard9630/rep-theory">Source Code</a></td>
 </tr>
 <tr>
 <td width="28%" valign="middle"><a href="https://github.com/ellysheppard9630/integration-patterns"><img src="assets/projects/integration-patterns.svg" width="224" alt="Integration Patterns project illustration"></a></td>
@@ -54,6 +58,6 @@ A mix of tools I use for technical discovery, side projects, analytics, prototyp
 
 ## When I’m not building things
 
-CrossFit, weightlifting, running, and the occasional side project that got a little out of hand.
+CrossFit, weightlifting, running, and the occasional side project that got a little out of hand. Sometimes those interests turn into something like [Rep Theory](https://ellysheppard9630.github.io/rep-theory/).
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/elly-sheppard-cspo-icbb-05b0731a2)** · **[Explore my GitHub](https://github.com/ellysheppard9630)**
+**[Connect on LinkedIn](https://www.linkedin.com/in/elly-sheppard-pm/)** · **[Explore my GitHub](https://github.com/ellysheppard9630)**
